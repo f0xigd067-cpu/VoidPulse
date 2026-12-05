@@ -1,0 +1,17 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "voidpulse.menu",
+  "name": "VoidPulse",
+  "version": "v0.1.0",
+  "developer": "VoidPulse Team",
+  "description": "A free, modular Geometry Dash utility menu for Geode. Initial Android ARM64 development scaffold.",
+  "repository": "",
+  "resources": {
+    "sprites": [
+      "resources/*.png"
+    ]
+  }
+}
